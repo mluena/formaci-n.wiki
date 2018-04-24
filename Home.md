@@ -4,7 +4,7 @@
 
 **Closures** - contienen al menos una variable libre.
 
-La función pura, hace referencia a  sus argumentos y las variables que declara dentro. Una función pura puede contener una closure pero no al revés.
+La función pura, hace referencia a  sus argumentos y las variables que declara dentro. Una función pura puede contener una closure.
 El scope es el alcance de una variable, puede ser de dos tipos, global y local. A una variable cuyo scope es global se puede acceder desde cualquier parte del código, una local solo desde la función que la contiene. 
 Las variables son visibles de dentro hacia afuera , pero no de fuera hacia dentro. Viven dentro de su ámbito.
 
