@@ -1,8 +1,8 @@
 # Functions and closures
 
-### Funciones puras - no contienen variables libres (todas están ligadas a la función, bien definidas en su scope, bien pasadas por argumento).
+**Funciones puras** - no contienen variables libres (todas están ligadas a la función, bien definidas en su scope, bien pasadas por argumento).
 
-### Closures - contienen al menos una variable libre.
+**Closures** - contienen al menos una variable libre.
 
 La función pura, hace referencia a  sus argumentos y las variables que declara dentro. Una función pura puede contener una closure pero no al revés.
 El scope es el alcance de una variable, puede ser de dos tipos, global y local. A una variable cuyo scope es global se puede acceder desde cualquier parte del código, una local solo desde la función que la contiene. 
