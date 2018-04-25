@@ -11,7 +11,7 @@ You can also combine the ID selector with the type selector.
 
 **A, B** - Combine, selectors, with... commas! This selects all A and B elements.
 
-*  - **The Universal Selector** - select everything!
+**(*)**  - **The Universal Selector** - select everything!
 
  A * - **Combine the Universal Selector**. This selects all elements inside of A.
 
@@ -29,7 +29,7 @@ You can also combine the ID selector with the type selector.
 
 **Nth Child Pseudo-selector** - :nth-child(A) - Select an element by its order in another element, selects the nth (Ex: 1st, 3rd, 12th etc.) child element in another element.
 
-**Nth Last Child Selector ** - :nth-last-child(A) - Select an element by its order in another element, counting from the back
+**Nth Last Child Selector** - :nth-last-child(A) - Select an element by its order in another element, counting from the back
 
 **First of Type Selector** - :first-of-type - Select the first element of a specific type
 
