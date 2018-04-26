@@ -1,5 +1,3 @@
-# Functions and closures
-
 **Funciones puras** - no contienen variables libres (todas están ligadas a la función, bien definidas en su scope, bien pasadas por argumento).
 
 **Closures** - contienen al menos una variable libre.
