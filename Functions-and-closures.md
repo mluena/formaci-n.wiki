@@ -6,7 +6,7 @@ La función pura, hace referencia a  sus argumentos y las variables que declara 
 El scope es el alcance de una variable, puede ser de dos tipos, global y local. A una variable cuyo scope es global se puede acceder desde cualquier parte del código, una local solo desde la función que la contiene. 
 Las variables son visibles de dentro hacia afuera , pero no de fuera hacia dentro. Viven dentro de su ámbito.
 
-Con ECMAScript se incorporaron nuevas formas de definir variables con un scope diferente usando la palabra let en vez de var.
+Con ECMAScript6 se incorporaron nuevas formas de definir variables con un scope diferente usando la palabra let en vez de var.
 
 Este nuevo scope se conoce como scope de bloque. A diferencia del scope tradicional por función este scope está limitado al bloque de código donde fue definida la variable.
 
