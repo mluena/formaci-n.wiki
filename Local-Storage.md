@@ -3,6 +3,8 @@ Nos permite guardar, recuperar y eliminar.
 
 **sintaxis para guardar datos:**
 **sintaxis para recuperar datos:**
+
+https://github.com/mluena/formaci-n/blob/master/localStorageGet.png
 **sintaxis para eliminar datos:**
 
 
