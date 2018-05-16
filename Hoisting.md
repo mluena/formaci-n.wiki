@@ -3,3 +3,4 @@ Eleva la declaración de variables y funciones pero no su asignación. Es que po
 
 Podemos tener problemas de hoisting por ejemplo cuando hacemos una llamada a una función la cual está asignada a una variable. El intérprete moverá la declaración de la variable al principio, antes de la llamada a la función, pero no moverá la asignación por lo que tendremos un error de ejecución.
 
+![problemas hoisting](https://github.com/mluena/formaci-n/blob/master/hoisting.png)
