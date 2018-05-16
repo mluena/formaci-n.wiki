@@ -15,7 +15,7 @@ Nos permite tres acciones: guardar, recuperar y eliminar.
 ![localStorageRemove](https://github.com/mluena/formaci-n/blob/master/localStorageRemove.png)
 
 
-Como los datos son almacenados en forma de string utilizaremos los métodos JSON.stringfy() y JSON.parse() para cambiar el cambiar el formato según nos convenga y poder operar con ellos.
+Como los datos son almacenados en forma de string utilizaremos los métodos JSON.stringfy() y JSON.parse() para cambiar el formato según nos convenga y poder operar con ellos.
 
 **Características**
 
