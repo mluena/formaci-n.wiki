@@ -1,6 +1,5 @@
-Es una propiedad que te permite almacenar datos en nuestro dominio, los guarda dentro de un objeto en formato cadena de caracteres. Estos datos no se pierden aunque actualicemos el navegador.
-Podemos convertir el string almacenado en JSON, envolviendo los datos dentro de **JSON.stringfy()**.
-DEl mismo modo
+Ofrece la posibilidad de almacenar datos de forma local para un dominio en particular. Guarda los datos en formato cadena de caracteres. Estos datos no se pierden aunque actualicemos el navegador.
+
 Nos permite tres acciones: guardar, recuperar y eliminar.
 
 **sintaxis para guardar datos:**
@@ -16,7 +15,7 @@ Nos permite tres acciones: guardar, recuperar y eliminar.
 ![localStorageRemove](https://github.com/mluena/formaci-n/blob/master/localStorageRemove.png)
 
 
-Como los datos son almacenado en forma de string utilizaremos los métodos JSON.stringfy() y JSON.parse() para cambiar el cambiar el formato según nos convenga y poder operar con ellos.
+Como los datos son almacenados en forma de string utilizaremos los métodos JSON.stringfy() y JSON.parse() para cambiar el cambiar el formato según nos convenga y poder operar con ellos.
 
 **Características**
 
